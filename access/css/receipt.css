@@ -1,0 +1,134 @@
+body {
+    background-color: white;
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.receipt {
+    width: 80%;
+    margin: 30px auto;
+    display: block;
+    padding: 25px;
+}
+
+.info {
+    display: block;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    z-index: 100;
+}
+
+.info-container {
+    background-color: white;
+    padding: 100px;
+    text-align: center;
+    margin: 20% auto;
+    display: block;
+    font-weight: bold;
+    width: 50%;
+}
+
+@media (max-width: 767px) {
+    .info {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .receipt {
+        width: 75%;
+        margin: 30px auto;
+        display: block;
+        padding: 40px;
+    }  
+
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 80px;
+}
+
+.trans-top {
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(19, 37, 139);
+    text-align: center;
+}
+
+.generated {
+    font-size: 6px;
+    margin: 10px 0px 10px;
+    color: gray;
+    text-align: center;
+}
+
+.access-more {
+    font-weight: bolder;
+}
+
+
+.container-flex {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    padding: 10px 0px;
+    border-bottom: 1px solid lightgray;
+}
+
+/*
+.container-flex {
+    display: flex;
+    column-gap: 30px;
+    align-items: center;
+    padding: 10px 0px;
+    border-bottom: 1px solid lightgray;
+}
+    */
+
+.label {
+    font-size: 8px;
+    color: rgb(255, 150, 2);
+    font-weight: bold;
+    text-align: left;
+}
+
+.bb {
+    padding-top: 25px;
+}
+
+.values {
+    font-size: 8px;
+    color: rgb(19, 37, 139);
+    text-align: left;
+    font-weight: 500;
+}
+
+.values2 {
+    font-size: 8px;
+    color: rgb(19, 37, 139);
+    font-weight: 500;
+    padding: 5px 0px;
+}
+
+.lil-bottom-text {
+    font-size: 7px;
+    margin: 12px 0px;
+    color: gray;
+}
+
+.blue {
+    color: blue;
+    text-decoration: underline;
+}
+
+.footer {
+    font-size: 7px;
+    margin: 12px 0px;
+    color: gray;
+}

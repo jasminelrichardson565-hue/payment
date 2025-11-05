@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px;
+    margin: 0px; 
+    background-color: white;
+}
+
+.info {
+    display: block;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    z-index: 100;
+}
+
+.info-container {
+    background-color: white;
+    padding: 100px;
+    text-align: center;
+    margin: 20% auto;
+    display: block;
+    font-weight: bold;
+    width: 50%;
+}
+
+@media (max-width: 767px) {
+    .info {
+        display: none;
+    }
+}
+
+.receipt {
+    width: 80%;
+    margin: 30px auto;
+    display: block;
+    padding: 25px 25px;
+    background-image: url(../img/gtb-background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 500px) {
+    .receipt {
+        width: 90%;
+        margin: 30px auto;
+        display: block;
+        padding: 20px 10px;
+        background-image: url(../img/gtb-background.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }  
+
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: right;
+    font-size: 10px;
+    margin-bottom: 15px;
+}
+
+.container {
+    border-top: 1px solid black;
+    padding: 15px 0px;
+    margin: 15px 0px;
+}
+
+.each {
+    padding: 7px 0px;
+    font-size: 12px;
+}
+
+.label {
+    color: #FE830C;
+    font-weight: bolder;
+    font-size: 12px;
+}
+
+.each-right {
+    font-size: 12px;
+}
+
+.lil-text {
+    font-size: 11px;
+}

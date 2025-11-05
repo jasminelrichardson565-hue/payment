@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px;
+    margin: 0px; 
+    background-color: white;
+}
+
+.info {
+    display: block;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    z-index: 100;
+}
+
+.info-container {
+    background-color: white;
+    padding: 100px;
+    text-align: center;
+    margin: 20% auto;
+    display: block;
+    font-weight: bold;
+    width: 50%;
+}
+
+@media (max-width: 767px) {
+    .info {
+        display: none;
+    }
+}
+
+.receipt {
+    width: 80%;
+    margin: 30px auto;
+    display: block;
+    padding: 25px 25px;
+    background-color: white;
+}
+
+@media (max-width: 500px) {
+    .receipt {
+        width: 90%;
+        margin: 30px auto;
+        display: block;
+        padding: 20px 10px;
+        background-color: white;
+    }  
+
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.top-r {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.date-time {
+    margin: 5px 0px;
+    font-size: 13px;
+}
+
+.amount-section {
+    font-weight: bold;
+    font-size: 14px;
+    margin: 30px 0px 10px;
+}
+
+.amount {
+    font-size: 19px;
+}
+
+.amount-in-words {
+    font-size: 12px;
+}
+
+.completed {
+    font-weight: bold;
+    margin: 10px 0px;
+}
+
+.container {
+    margin: 30px 0px 0px;
+    border-bottom: 1px solid black;
+}
+
+.label {
+    margin: 10px 0px;
+}
+
+.label-right {
+    font-size: 15px;
+}
+
+.container-text {
+    font-size: 10px;
+    margin: 25px 0px 10px;
+}
+
+.top2 {
+    display: flex;
+    align-items: top;
+    justify-content: space-between;
+    font-size: 19px;
+}
+
+.end {
+    font-size: 7px;
+    margin-top: 20px;
+}
